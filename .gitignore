@@ -1,12 +1,13 @@
 # Abaikan semua file dan folder
 *
 
-# Tapi jangan abaikan file dan folder berikut
+# Jangan abaikan file dan folder berikut
 !.gitignore
 !mmdetection/
 !*.py
 !*.txt
 !*.md
+!*.ipynb
 
 # Abaikan semua file model besar
 *.pth
