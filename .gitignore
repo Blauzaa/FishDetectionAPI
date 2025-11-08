@@ -3,9 +3,10 @@
 
 # Tapi jangan abaikan file dan folder berikut
 !.gitignore
-# !datauji/
 !mmdetection/
 !*.py
 !*.txt
-# !*.pth
 !*.md
+
+# Abaikan semua file model besar
+*.pth
