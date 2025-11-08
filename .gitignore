@@ -3,7 +3,6 @@
 
 # Tapi jangan abaikan file dan folder berikut
 !.gitignore
-!datauji/
 !mmdetection/
 !*.py
 !*.txt
