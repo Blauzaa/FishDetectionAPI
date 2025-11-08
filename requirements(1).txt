@@ -1,0 +1,20 @@
+#requirements(1).txt
+conda create -n api_env python=3.10
+conda activate api_env
+
+# 2. Install PyTorch (CUDA)
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+
+# 3. Install dependencies
+conda install numpy scikit-learn flask jupyter cmake ninja -y
+pip install mmcv==2.1.0 -f https://download.openmmlab.com/mmcv/dist/cu121/torch2.3.0/index.html
+pip install -U openmim
+mim install mmdet
+pip install future tensorboard
+
+# 4. Jalankan Jupyter Notebook
+cd Documents\VSCode\python\Personal\FishDetectionAPI
+python api.py
+
+#5 Jalankan NGROK.EXE
+ngrok http 8080

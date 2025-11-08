@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.3.0+cpu
+torchvision==0.18.0+cpu
+torchaudio==2.3.0+cpu
+
+# MMCV akan dikompilasi dari source berkat flag di Dockerfile
+mmcv==2.1.0
+
+numpy
+scikit-learn
+flask
+Pillow
+openmim
+mmdet
