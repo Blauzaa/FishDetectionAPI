@@ -31,7 +31,7 @@ try:
         kwargs["weights_only"] = False
         return _orig_torch_load(*args, **kwargs)
     torch.load = torch_load_wrapper
-    
+    # Ini memuat seluruh konfigurasi, termasuk definisi test_pipeline dari file config
     cfg = Config.fromfile(CONFIG_FILE)
     
     if hasattr(cfg.model, 'bbox_head'):
@@ -39,7 +39,7 @@ try:
     elif hasattr(cfg.model, 'roi_head'):
         cfg.model.roi_head.bbox_head.num_classes = len(CLASSES)
     print(f"--- Jumlah kelas di model diatur ke: {len(CLASSES)} ---")
-
+    # Ini menginisialisasi model berdasarkan konfigurasi tersebut
     model = init_detector(cfg, CHECKPOINT_FILE, device=DEVICE)
     print("--- Model berhasil dimuat. Server siap menerima request. ---")
     
