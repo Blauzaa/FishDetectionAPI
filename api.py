@@ -12,7 +12,9 @@ import io
 
 CONFIG_FILE = 'mmdetection/configs/swin/retinanet_swin-s-p4-w7_fpn_1x_coco_custom.py'
 # CHECKPOINT_FILE = 'best_coco_bbox_mAP_epoch_89.pth' 
-CHECKPOINT_FILE = 'best_coco_bbox_mAP_epoch_140.pth'
+CHECKPOINT_FILE = 'best_coco_bbox_mAP_epoch_140.pth' 
+# CHECKPOINT_FILE = 'best_coco_bbox_mAP_epoch_186.pth' #model dataset campuran model 11
+# CHECKPOINT_FILE = 'best_coco_bbox_mAP_epoch_191.pth' #model dataset pure model 10
 CLASSES = (
     'Betta', 'Discuss', 'Glofish', 'Goldfish', 'Guppy', 'Gurami',
     'Manfish', 'Molly', 'Swordtail', 'Tiger Barb'

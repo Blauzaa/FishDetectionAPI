@@ -11,8 +11,8 @@ from PIL import Image, ImageDraw, ImageFont
 # ==================================================================
 API_URL = "http://192.168.18.118:8080/predict" 
 DATA_UJI_ROOT = "datauji" 
-HASIL_ROOT = "hasil_pengujian_0.9"
-CONFIDENCE_THRESHOLD = 0.9
+HASIL_ROOT = "hasil_pengujian_datasetcampuran_0.6"
+CONFIDENCE_THRESHOLD = 0.6
 # ==================================================================
 # DATA SEBENARNYA (GROUND TRUTH)
 # ==================================================================
